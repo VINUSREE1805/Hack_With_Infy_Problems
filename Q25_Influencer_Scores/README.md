@@ -2,7 +2,7 @@ Q25: Influencer Scores (Leaders in an Array)
 
 • Solution File: `influencer_scores.cpp`
 • Time Complexity: O(N)
-• Space Complexity: O(1) auxiliary space
+• Space Complexity: O(N) auxiliary space
 
 Problem Statement
 
